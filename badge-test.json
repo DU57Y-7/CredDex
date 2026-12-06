@@ -1,0 +1,10 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "BadgeClass",
+  "id": "https://creddex.dustinmcguire.com/ob/badge-test.json",
+  "name": "GUARD Test Badge",
+  "description": "Test badge to check importing into other badge wallets.",
+  "image": "https://creddex.dustinmcguire.com/ob/badge-test.png",
+  "criteria": { "narrative": "Issued for testing." },
+  "issuer": "https://creddex.dustinmcguire.com/ob/issuer-guard.json"
+}

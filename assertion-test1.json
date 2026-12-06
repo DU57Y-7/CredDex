@@ -1,0 +1,9 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://creddex.dustinmcguire.com/ob/assertion-test1.json",
+  "recipient": { "type": "email", "hashed": false, "identity": "dustinjmcguire@gmail.com" },
+  "badge": "https://creddex.dustinmcguire.com/ob/badge-test.json",
+  "issuedOn": "2026-12-06T00:00:00Z",
+  "verification": { "type": "HostedBadge" }
+}

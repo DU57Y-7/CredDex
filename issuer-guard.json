@@ -1,0 +1,7 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Issuer",
+  "id": "https://creddex.dustinmcguire.com/ob/issuer-guard.json",
+  "name": "GUARD",
+  "url": "https://creddex.dustinmcguire.com"
+}
